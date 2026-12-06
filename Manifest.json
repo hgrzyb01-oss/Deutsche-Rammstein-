@@ -1,0 +1,24 @@
+{
+  "name": "DEUTSCH HART - Niemiecki z Rammstein",
+  "short_name": "Deutsch Hart",
+  "description": "Nauka słówek i rozkład gramatyczny tekstów Rammstein",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#ef4444",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
